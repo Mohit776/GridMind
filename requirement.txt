@@ -1,0 +1,7 @@
+# Crossword engine runtime dependencies
+
+# Run GPT-OSS on Groq for clue generation and player guesses.
+groq
+
+# Extract article text from HTML.
+beautifulsoup4

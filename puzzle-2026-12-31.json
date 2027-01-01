@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "draft-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####JAMES",
+    "####A####",
+    "PEARCE###",
+    "####K##T#",
+    "##HASFORD",
+    "####O##U#",
+    "#BURNHAM#",
+    "#B#####P#",
+    "#BAVUMA##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "JAMES",
+      "clue": "Chief executive of BT Business who spoke about phone box upgrades",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "JACKSON",
+      "clue": "WNBA player involved in an alleged February incident reported in the Falcons release story",
+      "topic": "sports",
+      "source": {
+        "title": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PEARCE",
+      "clue": "Former Falcons first-round pick released after a reported fight with a teammate",
+      "topic": "sports",
+      "source": {
+        "title": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "TRUMP",
+      "clue": "U.S. president who raised tariffs on Canadian cars",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "HASFORD",
+      "clue": "Author of the novel that inspired Full Metal Jacket",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "BURNHAM",
+      "clue": "Politician whose growth goal depends on less London spending",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "BBB",
+      "clue": "UK public bank cited alongside the National Wealth Fund in a Demos report (abbr.)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "BAVUMA",
+      "clue": "South Africa captain who described bowlers’ performance as chalk and cheese",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa learn lessons and leave England looking for answers before decider",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "2A",
+          "guess": "PEARCE"
+        },
+        {
+          "word": "3D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "BOB"
+        },
+        {
+          "word": "6A",
+          "guess": "BAVUMA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "JESSICA"
+        },
+        {
+          "word": "2A",
+          "guess": "PEARCE"
+        },
+        {
+          "word": "3D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "4A",
+          "guess": "HASFORD"
+        },
+        {
+          "word": "5A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "BOE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JAMES"
+        },
+        {
+          "word": "2A",
+          "guess": "PEARCE"
+        },
+        {
+          "word": "3D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "4A",
+          "guess": "HASFORD"
+        },
+        {
+          "word": "5A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "ABDEVI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "BOE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
